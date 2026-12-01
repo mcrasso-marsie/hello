@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "id": "5332f9e6-1b19-4096-91bc-926fd9c21522",
+  "timestamp": "2026-12-01T19:24:56Z",
+  "tool": {
+    "name": "synthesis"
+  },
+  "files": [
+    {
+      "path": "pr_sensor-prototype.sh",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 73,
+              "content_hash": "sha256:5fad84233805adb82c6aeada8307b5fc7e33a928924d992db53b7eac5d5e1bfd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/arch/test_longest_line_layering.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 87,
+              "content_hash": "sha256:1f3e2e2081044ed7e809b0e5807eb07ec636d5f522cba0d267ca0a946f2f044c"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "pbi": "SPEC-0006/PBI-0005",
+    "rev": 1,
+    "base_revision": "2f7a90fbeed456f0c8eed588a81eb2604768415a"
+  }
+}
