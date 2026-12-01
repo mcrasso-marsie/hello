@@ -3,7 +3,7 @@ artifact_type: context map
 id: CTXMAP-hello
 scope: project
 status: Generated
-generated_from: 8b44207c9e42d1e39ff7c1c6e56b91c9ec6a0d53
+generated_from: ad860f11e2b6e82a0ed22f48f7c6fc792153a3d2
 ---
 
 # Context Map: hello
@@ -53,6 +53,7 @@ generated_from: 8b44207c9e42d1e39ff7c1c6e56b91c9ec6a0d53
 | Explicit '-' stdin marker sharing the file decode path (ADR-0009) | docs/adrs/ADR-0009.md | ADR |
 | Four-field labeled success output for wordcount (ADR-0012) | docs/adrs/ADR-0012.md | ADR |
 | Longest-line measure reuses the word rule and terminator set in a pure counter (ADR-0013) | docs/adrs/ADR-0013.md | ADR |
+| Four-field labeled success output with longest_line_words (supersedes ADR-0008) (ADR-0014) | docs/adrs/ADR-0014.md | ADR |
 | Architecture (ARCH-0001) | docs/architecture.md | architecture |
 
 ## Validation Checklist
