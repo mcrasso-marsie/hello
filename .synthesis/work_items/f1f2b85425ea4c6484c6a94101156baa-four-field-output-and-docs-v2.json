@@ -44,7 +44,7 @@
   "pending_artifacts": {},
   "quiz_questions": {},
   "passed_quizzes": {},
-  "rework_notes": null,
+  "rework_notes": "The Quality Gate rejected the previous run of this PBI:\n- ADR-0008: A successful wordcount run prints exactly one stdout line matching `^words: \\d+ characters: \\d+ lines: \\d+\\n$`, with empty stderr and exit 0:\n============================= test session starts ==============================\nplatform darwin -- Python 3.11.12, pytest-9.2.0, pluggy-1.7.0\nrootdir: /Users/marco/src/marsie/hello\nconfigfile: pyproject.toml\nplugins: bdd-9.0.1\ncollected 0 items\n\n============================ no tests ran in 0.01s =============================",
   "trunk_merge_pending": false,
   "rebase_pending": false,
   "landing_pending": false,
