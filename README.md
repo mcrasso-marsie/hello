@@ -1,6 +1,6 @@
 # hello
 
-Local, dependency-free text utilities. The first utility is `wordcount`, which reports the number of words, the number of visible characters and the number of terminated lines in one text file or on standard input.
+Local, dependency-free text utilities. The first utility is `wordcount`, which reports the number of words, the number of visible characters and the number of terminated lines and the word count of the longest line in one text file or on standard input.
 
 ## Install
 
@@ -18,29 +18,29 @@ This creates the project environment and installs the `wordcount` command into i
 uv run wordcount PATH
 ```
 
-`PATH` is exactly one path to a UTF-8 text file. On success, `wordcount` prints exactly one line of the form `words: <N> characters: <M> lines: <L>` followed by a newline and exits with status 0.
+`PATH` is exactly one path to a UTF-8 text file. On success, `wordcount` prints exactly one line of the form `words: <N> characters: <M> lines: <L> longest_line_words: <K>` followed by a newline and exits with status 0.
 
 For example, for a file containing `one two three`:
 
 ```sh
 uv run wordcount notes.txt
-words: 3 characters: 11 lines: 0
+words: 3 characters: 11 lines: 0 longest_line_words: 3
 ```
 
-The file has no line terminator, so its line count is 0. For a file containing `hello world`, a newline, `bye` and a final newline:
+The file has no line terminator, so its line count is 0, but its longest line still has 3 words. For a file containing `hello world`, a newline, `bye` and a final newline:
 
 ```sh
 uv run wordcount notes.txt
-words: 3 characters: 13 lines: 2
+words: 3 characters: 13 lines: 2 longest_line_words: 2
 ```
 
-The line count adds no new flag: the three counts are always reported together.
+The line count and the longest-line word count add no new flag: the four values are always reported together.
 
 ## Standard input
 
 ```sh
 printf 'a b\n' | uv run wordcount -
-words: 2 characters: 2 lines: 1
+words: 2 characters: 2 lines: 1 longest_line_words: 2
 ```
 
 `wordcount -` reads standard input instead of a file. The `-` argument reads all bytes from standard input until end of input, so when you type the text in a terminal, finish it with Ctrl-D. The bytes are decoded as UTF-8 and counted exactly like a file, so the same bytes give the same output line from a file and from standard input. Standard input is read only when the argument is exactly `-`: running `wordcount` with no argument never reads it and is a usage error.
@@ -90,9 +90,22 @@ CRLF counts as one terminator, not two. No other character ends a line; tabs, sp
 
 The line rule differs from `wc -l`, which counts only LF (U+000A). `wordcount` also counts CR, CRLF, VT, FF, FS, GS, RS, NEL, LS and PS, so a file that uses only CR line endings has lines here but 0 for `wc -l`.
 
+## Longest-line rule
+
+`<K>` is the highest word count found on any single line. Text is split into lines at the same terminators as the line rule, with CRLF counting as one terminator, and each line's words are counted with the word rule. Unlike `<L>`, an unterminated final segment counts as a line for this measure, and a trailing terminator adds no extra line. Empty input, and input with no words, gives `longest_line_words: 0`.
+
+| Text | `lines` | `longest_line_words` |
+|------|---------|----------------------|
+| `a b c` | 0 | 3 |
+| `a b\n` | 1 | 2 |
+| `one two\nthree four five\nsix\n` | 3 | 3 |
+| empty file | 0 | 0 |
+
+`lines` excludes the unterminated final segment because it counts terminators, so `a b c` has no terminated line and `lines` is 0. `longest_line_words` includes it because it measures words per line, and dropping the last segment would hide its words: `a b c` has a line of 3 words, so the result is 3.
+
 ## Output change
 
-The earlier bare-integer output (just the word count, for example `3`) no longer applies. The earlier two-field output `words: <N> characters: <M>` also no longer applies. Every successful run now prints the labeled `words: <N> characters: <M> lines: <L>` line, so anything that parsed an earlier output must parse this line instead. There is no flag to restore either old output.
+The earlier bare-integer output (just the word count, for example `3`) no longer applies. The earlier two-field output `words: <N> characters: <M>` also no longer applies. The earlier three-field output `words: <N> characters: <M> lines: <L>` also no longer applies. Every successful run now prints the labeled `words: <N> characters: <M> lines: <L> longest_line_words: <K>` line, so anything that parsed an earlier output must parse this line instead. There is no flag to restore any old output.
 
 ## Errors and exit status
 
