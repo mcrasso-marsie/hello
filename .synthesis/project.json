@@ -12,5 +12,7 @@
   "settings": {
     "token_quota": null
   },
-  "provenance": "created"
+  "provenance": "created",
+  "acceptance_skill": "/Users/marco/src/marsie/synthesis/resources/skills/acceptance/SKILL.md",
+  "judge_model": "openrouter:anthropic/claude-opus-5.5"
 }

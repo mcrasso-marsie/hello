@@ -31,7 +31,7 @@
       "gate": "ACCEPTANCE_GATE"
     }
   ],
-  "current_index": 4,
+  "current_index": 7,
   "rejection_count": 0,
   "pbi_id": "document-longest-line-field",
   "child_ids": [],

@@ -31,7 +31,7 @@
       "gate": "ACCEPTANCE_GATE"
     }
   ],
-  "current_index": 4,
+  "current_index": 7,
   "rejection_count": 0,
   "pbi_id": "add-longest-line-module",
   "child_ids": [],
@@ -55,7 +55,7 @@
     "token_quota": null
   },
   "resume_index": null,
-  "waiting_on_amendment": true,
+  "waiting_on_amendment": false,
   "intent": null,
   "spec_judge": "",
   "amendment_owner": "",
