@@ -44,7 +44,7 @@
   "pending_artifacts": {},
   "quiz_questions": {},
   "passed_quizzes": {},
-  "rework_notes": null,
+  "rework_notes": "The spec was amended after this report, and approved again: The directive cannot be satisfied as written. Extending ALLOWED_CHANGES in the guardrail step definition is itself a change to a pre-existing, HEAD-tracked test statement (assign ALLOWED_CHANGES), and the guardrail checks that file too, so it fails on its own edit. Permitting that would need a self-entry for assign ALLOWED_CHANGES or a similar exemption, which the directive (\"exactly those additions\") and SPEC-0006's guardrail scenario do not allow. (it contradicted or extended: SPEC-0006, Scenario \"guardrail suite permits the two new arch tests and nothing else\": it requires that the guardrail passes on the uncommitted working tree after ALLOWED_CHANGES is extended, and that no other pre-existing test file changed beyond the JUDGMENT_BOUNDARIES list in tests/test_agents_md.py. It never lists the guardrail step definition's own ALLOWED_CHANGES assignment as an allowed change, though the required edit necessarily changes it.). Build against the amended spec.",
   "trunk_merge_pending": false,
   "rebase_pending": false,
   "landing_pending": false,
@@ -55,7 +55,7 @@
     "token_quota": null
   },
   "resume_index": null,
-  "waiting_on_amendment": false,
+  "waiting_on_amendment": true,
   "intent": null,
   "spec_judge": "",
   "amendment_owner": "",
