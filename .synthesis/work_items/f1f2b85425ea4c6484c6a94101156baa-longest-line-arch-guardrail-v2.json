@@ -31,7 +31,7 @@
       "gate": "ACCEPTANCE_GATE"
     }
   ],
-  "current_index": 4,
+  "current_index": 5,
   "rejection_count": 0,
   "pbi_id": "longest-line-arch-guardrail-v2",
   "child_ids": [],
@@ -44,7 +44,7 @@
   "pending_artifacts": {},
   "quiz_questions": {},
   "passed_quizzes": {},
-  "rework_notes": "The spec was amended after this report, and approved again: The amended SPEC-0006 requires adding two arch tests and their constants to tests/arch/test_layering.py, yet the unchanged guardrail rejects any such addition, and the amendment grants no exemption. The guardrail scenario and the Quality Gate scenario cannot both pass. (it contradicted or extended: SPEC-0006 Definition of Done (\"tests/arch/test_layering.py gains the two functions ... plus the module-level constants\") versus SPEC-0006 Constraints (\"Its ALLOWED_CHANGES assignment stays as it is in HEAD, so the two new arch tests need an approved exemption before the guardrail passes\") and the amendment (\"needs an exemption or a separate approval path, which this Contract does not grant\"). Also SPEC-0004 guardrail scenario \"the existing SPEC-0001 to SPEC-0003 test suite passes unchanged\".). Build against the amended spec.",
+  "rework_notes": null,
   "trunk_merge_pending": false,
   "rebase_pending": false,
   "landing_pending": false,
@@ -55,7 +55,7 @@
     "token_quota": null
   },
   "resume_index": null,
-  "waiting_on_amendment": true,
+  "waiting_on_amendment": false,
   "intent": null,
   "spec_judge": "",
   "amendment_owner": "",
