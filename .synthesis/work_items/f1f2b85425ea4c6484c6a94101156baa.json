@@ -31,7 +31,7 @@
       "gate": "ACCEPTANCE_GATE"
     }
   ],
-  "current_index": 7,
+  "current_index": 3,
   "rejection_count": 0,
   "pbi_id": null,
   "child_ids": [
@@ -50,7 +50,7 @@
   "pending_artifacts": {},
   "quiz_questions": {},
   "passed_quizzes": {},
-  "rework_notes": null,
+  "rework_notes": "A review comment on pull request #27 by mcrasso-marsie rerouted to PBI_PLANNING. The comment asks to rewrite README.md in the Synthesis writing style. The spec requires README.md to document the four-field line and the examples but sets no wording, so a simpler text still satisfies it. Comment: README.md is ok, but I would prefer to simplify it by using the synthesis suggested writing style.",
   "trunk_merge_pending": false,
   "rebase_pending": false,
   "landing_pending": false,
