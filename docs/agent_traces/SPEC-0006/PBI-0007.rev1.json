@@ -1,0 +1,128 @@
+{
+  "version": "1.0.0",
+  "id": "19354a51-da63-4df8-b94f-af0fff537bd4",
+  "timestamp": "2026-12-02T18:03:21Z",
+  "tool": {
+    "name": "synthesis"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 3,
+              "end_line": 3,
+              "content_hash": "sha256:e15c1700ee282754a5d01db428461a7ac2d3630597f222a45015802fc135d4cb"
+            },
+            {
+              "start_line": 7,
+              "end_line": 7,
+              "content_hash": "sha256:d1f13814c0643dc6b49a9d54e0a70dd65116f0b2ce41d340ac25739fc113cd8b"
+            },
+            {
+              "start_line": 13,
+              "end_line": 13,
+              "content_hash": "sha256:9a59529a4a33568294ca544f3a335e2e5321f74f0c057434df38f49a63823c40"
+            },
+            {
+              "start_line": 21,
+              "end_line": 21,
+              "content_hash": "sha256:c360aadc47c4bb590358557744c33af1df3daadf7a6fd6961614a225a11710e9"
+            },
+            {
+              "start_line": 23,
+              "end_line": 23,
+              "content_hash": "sha256:f0289f4dad89653cbdc1d8444064241c3ba8b7448ab1a7d5d5555517b75eb7ec"
+            },
+            {
+              "start_line": 30,
+              "end_line": 30,
+              "content_hash": "sha256:dd50abb480971ba21ab1964cb456bee0d20589d8aa6b8d9c065d20b9e6cf28aa"
+            },
+            {
+              "start_line": 37,
+              "end_line": 37,
+              "content_hash": "sha256:c4e7a8491aa1294647244211c150ccf573ca3b2ca86405fb0809026495b9e8d4"
+            },
+            {
+              "start_line": 46,
+              "end_line": 46,
+              "content_hash": "sha256:8ec43def75371db3806b72d6bc878fe4bd3294cc3694b2a72b3335e00384f0c7"
+            },
+            {
+              "start_line": 48,
+              "end_line": 48,
+              "content_hash": "sha256:a8f3a67daf031e758b42ab6ef01d4428c4868c0a927561a82971e0a0cec3713d"
+            },
+            {
+              "start_line": 50,
+              "end_line": 52,
+              "content_hash": "sha256:33807d0b4b0fc8c12a1bd41f283a7964ea4bda92c0a782bb5655710a5442ec1f"
+            },
+            {
+              "start_line": 60,
+              "end_line": 60,
+              "content_hash": "sha256:bde3abded8df83e57ab020aba89272504cea44fefbfbb09e9ecc787f2ddb682d"
+            },
+            {
+              "start_line": 64,
+              "end_line": 64,
+              "content_hash": "sha256:f43fa0377f338f8f3a685b4db381154ed24280b8019f4b27a7fc1e5a1f49a4ef"
+            },
+            {
+              "start_line": 68,
+              "end_line": 68,
+              "content_hash": "sha256:7ace038381dc2544be2ce8c9363579a9dbbb13f9dd98fd0f574855dc6f781c5c"
+            },
+            {
+              "start_line": 84,
+              "end_line": 84,
+              "content_hash": "sha256:84781da460e04a1a9d6f4c74e0efc8b0bfc5dad6bc7f0b71a16ae3fe60cb9844"
+            },
+            {
+              "start_line": 93,
+              "end_line": 93,
+              "content_hash": "sha256:904c12aff033015cd6a2e9761382819bbfedf5bca17cb591a7648f2244907310"
+            },
+            {
+              "start_line": 97,
+              "end_line": 97,
+              "content_hash": "sha256:9e2937b9ba126d8b4f8ea0ff74721cbe3d78038c7909290d9862d4e1a00129b1"
+            },
+            {
+              "start_line": 106,
+              "end_line": 106,
+              "content_hash": "sha256:aae10b073d174bc54cccef7371b5f35f396fb859e0e26f19a1dee60e9ed158a3"
+            },
+            {
+              "start_line": 110,
+              "end_line": 110,
+              "content_hash": "sha256:dbaad8661bec892a556b4ce3ff1ad34fb57880c827bfb32724f3f8c7bc587e9a"
+            },
+            {
+              "start_line": 114,
+              "end_line": 114,
+              "content_hash": "sha256:a82f9048cc27c99e7a500d7c17ae6b5b5b756b586b1cc4e36e9219fec9be469f"
+            },
+            {
+              "start_line": 119,
+              "end_line": 119,
+              "content_hash": "sha256:bc0100b679bd3274e667f203af78d86affeeaa927b4b1a9093cbec714cf312f8"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "pbi": "SPEC-0006/PBI-0007",
+    "rev": 1,
+    "base_revision": "8229a06f6dfd1a4a8e81908f6d7cc837945a6084"
+  }
+}
