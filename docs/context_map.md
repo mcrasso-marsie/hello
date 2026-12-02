@@ -3,7 +3,7 @@ artifact_type: context map
 id: CTXMAP-hello
 scope: project
 status: Generated
-generated_from: 933c3edd94bd300b0fca843f503ec855b8339148
+generated_from: ad860f11e2b6e82a0ed22f48f7c6fc792153a3d2
 ---
 
 # Context Map: hello
@@ -22,10 +22,11 @@ generated_from: 933c3edd94bd300b0fca843f503ec855b8339148
 |------|------|----------|------------|
 | hello (hello) | system | docs/architecture.md#8-system-decomposition |  |
 | hello command-line package (hello-cli) | container | docs/architecture.md#8-system-decomposition |  |
-| Word-count command (word-count-command) | component | docs/architecture.md#8-system-decomposition | Word counter, Character counter, Line counter |
+| Word-count command (word-count-command) | component | docs/architecture.md#8-system-decomposition | Word counter, Character counter, Line counter, Longest-line counter |
 | Word counter (word-counter) | component | docs/architecture.md#8-system-decomposition |  |
 | Character counter (character-counter) | component | docs/architecture.md#8-system-decomposition |  |
 | Line counter (line-counter) | component | docs/architecture.md#8-system-decomposition |  |
+| Longest-line counter (longest-line-counter) | component | docs/architecture.md#8-system-decomposition | Word counter, Line counter |
 
 ## Glossary
 
@@ -41,6 +42,7 @@ generated_from: 933c3edd94bd300b0fca843f503ec855b8339148
 | Character count in word-count output (SPEC-0002) | docs/specs/SPEC-0002.md | spec |
 | Line count in word-count output (SPEC-0003) | docs/specs/SPEC-0003.md | spec |
 | Standard input through an explicit '-' argument (SPEC-0004) | docs/specs/SPEC-0004.md | spec |
+| Longest-line word count in word-count output (SPEC-0006) | docs/specs/SPEC-0006.md | spec |
 | Standard-library-only runtime (ADR-0001) | docs/adrs/ADR-0001.md | ADR |
 | Pure word counter separated from command I/O (ADR-0002) | docs/adrs/ADR-0002.md | ADR |
 | Minimal Quality Gate toolchain: ruff, mypy, pytest (ADR-0003) | docs/adrs/ADR-0003.md | ADR |
@@ -49,6 +51,9 @@ generated_from: 933c3edd94bd300b0fca843f503ec855b8339148
 | Explicit line-terminator rule in a pure line counter (ADR-0007) | docs/adrs/ADR-0007.md | ADR |
 | Three-field labeled success output for wordcount (supersedes ADR-0006) (ADR-0008) | docs/adrs/ADR-0008.md | ADR |
 | Explicit '-' stdin marker sharing the file decode path (ADR-0009) | docs/adrs/ADR-0009.md | ADR |
+| Four-field labeled success output for wordcount (ADR-0012) | docs/adrs/ADR-0012.md | ADR |
+| Longest-line measure reuses the word rule and terminator set in a pure counter (ADR-0013) | docs/adrs/ADR-0013.md | ADR |
+| Four-field labeled success output with longest_line_words (supersedes ADR-0008) (ADR-0014) | docs/adrs/ADR-0014.md | ADR |
 | Architecture (ARCH-0001) | docs/architecture.md | architecture |
 
 ## Validation Checklist

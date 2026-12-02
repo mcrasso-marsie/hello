@@ -1,4 +1,4 @@
-"""Command-line entry point: ``wordcount PATH|-`` prints a UTF-8 file's or stdin's word, character and line counts."""
+"""Command-line entry point: ``wordcount PATH|-`` prints a UTF-8 file's or stdin's word, character, line and longest-line counts."""
 
 import argparse
 import sys
@@ -6,6 +6,7 @@ import sys
 from hello.characters import count_characters
 from hello.counter import count_words
 from hello.lines import count_lines
+from hello.longest_line import longest_line_words
 
 
 def _fail(message: str) -> int:
@@ -32,11 +33,11 @@ def _decode(data: bytes) -> str:
 
 
 def main(argv: list[str] | None = None) -> int:
-    """Parse ``PATH`` or ``-``, count the words, characters and lines in that input and print them."""
+    """Parse ``PATH`` or ``-``, count the words, characters, lines and longest line in that input and print them."""
     parser = argparse.ArgumentParser(
         prog="wordcount",
         description=(
-            "Print the number of words, characters and lines in a UTF-8 text file, "
+            "Print the number of words, characters, lines and longest-line words in a UTF-8 text file, "
             "or in standard input when PATH is '-'."
         ),
     )
@@ -60,5 +61,9 @@ def main(argv: list[str] | None = None) -> int:
     words = count_words(text)
     characters = count_characters(text)
     lines = count_lines(text)
-    print(f"words: {words} characters: {characters} lines: {lines}")
+    longest = longest_line_words(text)
+    print(
+        f"words: {words} characters: {characters} lines: {lines} "
+        f"longest_line_words: {longest}"
+    )
     return 0

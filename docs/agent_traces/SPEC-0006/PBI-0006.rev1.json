@@ -1,0 +1,440 @@
+{
+  "version": "1.0.0",
+  "id": "f73c80c7-3499-4554-b464-1f345b92d65c",
+  "timestamp": "2026-12-01T21:33:04Z",
+  "tool": {
+    "name": "synthesis"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 3,
+              "end_line": 3,
+              "content_hash": "sha256:0676e96d0f645622567ca19b7a733d9c07272a2b628534d52db87526d3105bad"
+            },
+            {
+              "start_line": 21,
+              "end_line": 21,
+              "content_hash": "sha256:a7ff4093aead306e728ccbebb05d9de126593830a72092762d5d64c8187aa1eb"
+            },
+            {
+              "start_line": 27,
+              "end_line": 27,
+              "content_hash": "sha256:7c8c4f88d5b1a837a8183dda801605d042b01babd36c43b6586e41aa7464bc1e"
+            },
+            {
+              "start_line": 30,
+              "end_line": 30,
+              "content_hash": "sha256:8597f5c70f4aed0196dc035ea7722e0cadcb497481576da672fc48e75742ce4c"
+            },
+            {
+              "start_line": 34,
+              "end_line": 34,
+              "content_hash": "sha256:6379b9d82eb5d1d2b1df721ee3000a8d7ccf686713ad0ddcde9b91b9f118458b"
+            },
+            {
+              "start_line": 37,
+              "end_line": 37,
+              "content_hash": "sha256:5979a070fc4863bdbeca3e87123bf46bb3e4200df687bdd1bf6fa1d2b9ea63d0"
+            },
+            {
+              "start_line": 43,
+              "end_line": 43,
+              "content_hash": "sha256:70f295b332b247c38a211716c1d3ac85d0d7b9847408983ea978287dca27b4b8"
+            },
+            {
+              "start_line": 93,
+              "end_line": 105,
+              "content_hash": "sha256:41f8f4b0289793fe70b0ea5beb1bf7401619a07eb8e41a2896b4ce9fb88c5bb9"
+            },
+            {
+              "start_line": 108,
+              "end_line": 108,
+              "content_hash": "sha256:c4b0574774926cce0e9db324e7c043ee623125adfdd88efeff73f15a80435fef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "docs/specs/SPEC-0003.md",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 137,
+              "end_line": 138,
+              "content_hash": "sha256:346cc497cc39d4c3ace02f37901306f8ee9c343ffae015ac8c6b78aea9f475e1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "docs/specs/SPEC-0004.md",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 66,
+              "end_line": 67,
+              "content_hash": "sha256:f265ba67009587167e054cf10af86acbe70264a00d7d6ccdb8d939fc76fc2875"
+            },
+            {
+              "start_line": 80,
+              "end_line": 81,
+              "content_hash": "sha256:818fb75c73e01f8c93697f1c362455629e4fdd3d31cccc304bb350e7acea5d24"
+            },
+            {
+              "start_line": 144,
+              "end_line": 144,
+              "content_hash": "sha256:7f4d20bb46549a9c1ee78dfbb8fbb50738279abc21ce556c642bb59805fc9f19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src/hello/cli.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 1,
+              "content_hash": "sha256:fad878747bc56a8b7756513246daa338e6eda6910efd4e4bc56a19a1f1ac5bac"
+            },
+            {
+              "start_line": 9,
+              "end_line": 9,
+              "content_hash": "sha256:8ea236e6f1bf555eb4242512ebacb1b6a129dfc8729794870483244cb2d5ea46"
+            },
+            {
+              "start_line": 36,
+              "end_line": 36,
+              "content_hash": "sha256:1429a76217f0d395eaf6fe4de6d485097e30f99bf4b6e69c39419915d7ff1c31"
+            },
+            {
+              "start_line": 40,
+              "end_line": 40,
+              "content_hash": "sha256:38cec36e6a74484e43a27315302a00ed9103d44bd7c934ffcb5aa8ef1d92c23a"
+            },
+            {
+              "start_line": 64,
+              "end_line": 68,
+              "content_hash": "sha256:71a2f90913b2eb6c3d578d2eee2cdff6d1f6eaa991c1718edc1c9d3166398503"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/features/cli-prints-four-fields-for-a-multi-line-file.feature",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 8,
+              "content_hash": "sha256:b0887d2c50621cbc03513648f77b5cd2a147da02137190f907d5ff8e1f0985fb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/features/guardrail-file-literally-named-dash-is-counted-through-dot-slash.feature",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 7,
+              "end_line": 7,
+              "content_hash": "sha256:37da358e1ac5909ae6641b7ade25c751219542446b38b86cc1a865014bf7b8a6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/features/piped-text-is-counted-through-the-dash-argument.feature",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 6,
+              "end_line": 6,
+              "content_hash": "sha256:37da358e1ac5909ae6641b7ade25c751219542446b38b86cc1a865014bf7b8a6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/features/wordcount-prints-the-count-of-a-simple-file.feature",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 7,
+              "end_line": 7,
+              "content_hash": "sha256:3ce64a0fa0d412203bcb5c885a1f883acc5a9eb4ae3f2c3a6f6b61be20d9d568"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/step_defs/test_cli_prints_four_fields_for_a_multi_line_file.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 61,
+              "content_hash": "sha256:f5d68689b329c3d904c2d341a24ebb7709bef371fd8ac171c2c4831621808f2f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/step_defs/test_file_and_standard_input_give_identical_output_for_the_same_bytes.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 98,
+              "end_line": 98,
+              "content_hash": "sha256:1dd3dee0051242040d5355c8a2106e693a000acdcdbe10faa375bcb8782f3545"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/step_defs/test_guardrail_file_literally_named_dash_is_counted_through_dot_slash.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 53,
+              "end_line": 53,
+              "content_hash": "sha256:2d7ce68b557e096b48ab0e11e810a3dedf04c79dfeacc72aa521160e9476749b"
+            },
+            {
+              "start_line": 55,
+              "end_line": 55,
+              "content_hash": "sha256:ad4b32214ea2b784f96d1ebe50b18ba4574973b181d31f4c9a9c8a4fafebe192"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/step_defs/test_piped_text_is_counted_through_the_dash_argument.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 40,
+              "end_line": 40,
+              "content_hash": "sha256:2d7ce68b557e096b48ab0e11e810a3dedf04c79dfeacc72aa521160e9476749b"
+            },
+            {
+              "start_line": 42,
+              "end_line": 42,
+              "content_hash": "sha256:ad4b32214ea2b784f96d1ebe50b18ba4574973b181d31f4c9a9c8a4fafebe192"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/test_cli.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 17,
+              "end_line": 30,
+              "content_hash": "sha256:be1ffa554234bc1b40305c12b0ccb01a11e4c5c0213a5233b5b63f5e54831b29"
+            },
+            {
+              "start_line": 33,
+              "end_line": 33,
+              "content_hash": "sha256:0c5550c622327f2543291006b296e60dfc1b5091232177a0eab68a62dca2911a"
+            },
+            {
+              "start_line": 49,
+              "end_line": 49,
+              "content_hash": "sha256:fe68c41d5f81a9d7ce8ec307a862fba91a3b46d809619f0922e3be36244ba629"
+            },
+            {
+              "start_line": 52,
+              "end_line": 52,
+              "content_hash": "sha256:ba7f71fbcf09c5c5df187d1be34fc9e9b40af86ac47f25a107405def57377af0"
+            },
+            {
+              "start_line": 59,
+              "end_line": 68,
+              "content_hash": "sha256:9b6013cf98ded7b202849fa4c3bc5672d4083735483794bbbef3e6599645ef48"
+            },
+            {
+              "start_line": 75,
+              "end_line": 82,
+              "content_hash": "sha256:1adcd4043c362d029ff4115ef88ead8513ff3a982333259a129d0d9f6aea5450"
+            },
+            {
+              "start_line": 109,
+              "end_line": 112,
+              "content_hash": "sha256:04f364c64bcdce3f1ce166944651b56d7ec59e3502ffdf04bcad763b2f78c5b3"
+            },
+            {
+              "start_line": 123,
+              "end_line": 126,
+              "content_hash": "sha256:5d8cd9a6e052702693b78eeff0b68966e452cb75820890d0ee2fdd713785cf90"
+            },
+            {
+              "start_line": 137,
+              "end_line": 137,
+              "content_hash": "sha256:36453646266439ff25b07e5306b89d7130c5aabcaf65c613322e0b2598031352"
+            },
+            {
+              "start_line": 150,
+              "end_line": 150,
+              "content_hash": "sha256:bed114a3916be50ea9c0ffcb4aeb5b9635c2d74e40a6d4bf3564587189edf339"
+            },
+            {
+              "start_line": 156,
+              "end_line": 156,
+              "content_hash": "sha256:e9ab70eaab9f01c740655dd66975c016d95d1d019a9fa2ac0a56ca9541875b29"
+            },
+            {
+              "start_line": 163,
+              "end_line": 165,
+              "content_hash": "sha256:4a2815a617b22c3bb37b492727564fba4482329217c27c6d1c567837d83b6fac"
+            },
+            {
+              "start_line": 171,
+              "end_line": 181,
+              "content_hash": "sha256:6665ad1d5e3a791ccc913fb5a5158c7a0a36aad91bf1c5ee7cc7f63ddf866667"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/test_cli_stdin.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 19,
+              "end_line": 26,
+              "content_hash": "sha256:048970a8a9b1e77364dd7e0f0795a3c07a14ee68dff2ae77e12dc462eb925fd0"
+            },
+            {
+              "start_line": 52,
+              "end_line": 55,
+              "content_hash": "sha256:eb4e10f5fd604062c2dda97fbb9f2a41ab1701aa77e1dbeb7b2c0352dbbf21f2"
+            },
+            {
+              "start_line": 121,
+              "end_line": 124,
+              "content_hash": "sha256:5d8cd9a6e052702693b78eeff0b68966e452cb75820890d0ee2fdd713785cf90"
+            },
+            {
+              "start_line": 128,
+              "end_line": 131,
+              "content_hash": "sha256:5d8cd9a6e052702693b78eeff0b68966e452cb75820890d0ee2fdd713785cf90"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tests/test_console_script.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "ai",
+            "model_id": "openrouter/anthropic/claude-sonnet-5.5"
+          },
+          "ranges": [
+            {
+              "start_line": 24,
+              "end_line": 24,
+              "content_hash": "sha256:401c3d3fbff2a57458635e5562a51468946515ff594a26f956b30ef80fe7d2da"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "pbi": "SPEC-0006/PBI-0006",
+    "rev": 1,
+    "base_revision": "98038adb566e8b08939d5faaf7d8180e4cd7ebc8"
+  }
+}

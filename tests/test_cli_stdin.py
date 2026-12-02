@@ -16,11 +16,14 @@ def _feed_stdin(monkeypatch: pytest.MonkeyPatch, data: bytes) -> None:
 @pytest.mark.parametrize(
     ("data", "expected"),
     [
-        (b"a b\n", "words: 2 characters: 2 lines: 1\n"),
-        (b"", "words: 0 characters: 0 lines: 0\n"),
-        (b"a\r\nb\r\n", "words: 2 characters: 2 lines: 2\n"),
-        (b"a\rb\r", "words: 2 characters: 2 lines: 2\n"),
-        ("café naïve 日本\n".encode(), "words: 3 characters: 11 lines: 1\n"),
+        (b"a b\n", "words: 2 characters: 2 lines: 1 longest_line_words: 2\n"),
+        (b"", "words: 0 characters: 0 lines: 0 longest_line_words: 0\n"),
+        (b"a\r\nb\r\n", "words: 2 characters: 2 lines: 2 longest_line_words: 1\n"),
+        (b"a\rb\r", "words: 2 characters: 2 lines: 2 longest_line_words: 1\n"),
+        (
+            "café naïve 日本\n".encode(),
+            "words: 3 characters: 11 lines: 1 longest_line_words: 3\n",
+        ),
     ],
 )
 def test_dash_counts_stdin_bytes(
@@ -46,7 +49,10 @@ def test_dash_does_not_translate_newlines(
 
     assert main(["-"]) == 0
 
-    assert capsys.readouterr().out == "words: 2 characters: 2 lines: 3\n"
+    assert (
+        capsys.readouterr().out
+        == "words: 2 characters: 2 lines: 3 longest_line_words: 1\n"
+    )
 
 
 def test_dash_with_extra_argument_is_usage_error(
@@ -112,8 +118,14 @@ def test_lone_cr_sample_reports_two_lines_from_both_sources(
     path.write_bytes(b"a\rb\r")
 
     assert main([str(path)]) == 0
-    assert capsys.readouterr().out == "words: 2 characters: 2 lines: 2\n"
+    assert (
+        capsys.readouterr().out
+        == "words: 2 characters: 2 lines: 2 longest_line_words: 1\n"
+    )
 
     _feed_stdin(monkeypatch, b"a\rb\r")
     assert main(["-"]) == 0
-    assert capsys.readouterr().out == "words: 2 characters: 2 lines: 2\n"
+    assert (
+        capsys.readouterr().out
+        == "words: 2 characters: 2 lines: 2 longest_line_words: 1\n"
+    )

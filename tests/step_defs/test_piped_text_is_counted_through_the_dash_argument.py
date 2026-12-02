@@ -37,9 +37,9 @@ def run_wordcount_dash(capsys: pytest.CaptureFixture[str]) -> Outcome:
     return Outcome(status=status, stdout=captured.out, stderr=captured.err)
 
 
-@then("stdout is exactly `words: 2 characters: 2 lines: 1\\n`")
+@then("stdout is exactly `words: 2 characters: 2 lines: 1 longest_line_words: 2\\n`")
 def check_stdout(outcome: Outcome) -> None:
-    assert outcome.stdout == "words: 2 characters: 2 lines: 1\n"
+    assert outcome.stdout == "words: 2 characters: 2 lines: 1 longest_line_words: 2\n"
 
 
 @then("stderr is empty")

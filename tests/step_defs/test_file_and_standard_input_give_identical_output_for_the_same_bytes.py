@@ -95,6 +95,6 @@ def check_exit_status(comparison: Comparison) -> None:
 @then("the sample b'a\\rb\\r' reports `lines: 2` from both sources")
 def check_lone_cr_lines(comparison: Comparison) -> None:
     lone_cr_index = comparison.samples.index(b"a\rb\r")
-    expected = b"words: 2 characters: 2 lines: 2\n"
+    expected = b"words: 2 characters: 2 lines: 2 longest_line_words: 1\n"
     assert comparison.file_runs[lone_cr_index].stdout == expected
     assert comparison.stdin_runs[lone_cr_index].stdout == expected

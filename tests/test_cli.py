@@ -14,17 +14,23 @@ from hello.cli import main
 @pytest.mark.parametrize(
     ("content", "expected"),
     [
-        ("one two three\n", "words: 3 characters: 11 lines: 1\n"),
-        ("  alpha\t\tbeta\n\ngamma  ", "words: 3 characters: 14 lines: 2\n"),
-        ("Hello, world! It's-fine.", "words: 3 characters: 22 lines: 0\n"),
-        ("café naïve 日本", "words: 3 characters: 11 lines: 0\n"),
-        ("café", "words: 1 characters: 4 lines: 0\n"),
-        ("e\u0301", "words: 1 characters: 1 lines: 0\n"),
-        ("", "words: 0 characters: 0 lines: 0\n"),
-        ("  \t\n\n ", "words: 0 characters: 0 lines: 2\n"),
+        ("one two three\n", "words: 3 characters: 11 lines: 1 longest_line_words: 3\n"),
+        (
+            "  alpha\t\tbeta\n\ngamma  ",
+            "words: 3 characters: 14 lines: 2 longest_line_words: 2\n",
+        ),
+        (
+            "Hello, world! It's-fine.",
+            "words: 3 characters: 22 lines: 0 longest_line_words: 3\n",
+        ),
+        ("café naïve 日本", "words: 3 characters: 11 lines: 0 longest_line_words: 3\n"),
+        ("café", "words: 1 characters: 4 lines: 0 longest_line_words: 1\n"),
+        ("e\u0301", "words: 1 characters: 1 lines: 0 longest_line_words: 1\n"),
+        ("", "words: 0 characters: 0 lines: 0 longest_line_words: 0\n"),
+        ("  \t\n\n ", "words: 0 characters: 0 lines: 2 longest_line_words: 0\n"),
     ],
 )
-def test_success_output_is_labeled_three_field_line(
+def test_success_output_is_labeled_four_field_line(
     tmp_path: Path,
     capsys: pytest.CaptureFixture[str],
     content: str,
@@ -40,28 +46,40 @@ def test_success_output_is_labeled_three_field_line(
     assert captured.err == ""
 
 
-def test_success_output_is_one_labeled_three_field_line(
+def test_success_line_is_four_labeled_fields_in_order(
     tmp_path: Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    """SPEC-0003: the success line always has exactly the three labeled fields (ADR-0008)."""
+    """SPEC-0006: the success line always has exactly the four labeled fields in order (ADR-0014)."""
     path = tmp_path / "notes.txt"
     path.write_text("hello world\nbye\n", encoding="utf-8")
 
     assert main([str(path)]) == 0
 
     captured = capsys.readouterr()
-    assert re.match(r"^words: \d+ characters: \d+ lines: \d+\n$", captured.out)
+    assert re.fullmatch(
+        r"words: \d+ characters: \d+ lines: \d+ longest_line_words: \d+\n",
+        captured.out,
+    )
+    assert re.findall(r"(\w+):", captured.out) == [
+        "words",
+        "characters",
+        "lines",
+        "longest_line_words",
+    ]
     assert captured.err == ""
 
 
 @pytest.mark.parametrize(
     ("content", "expected"),
     [
-        ("hello world\nbye\n", "words: 3 characters: 13 lines: 2\n"),
-        ("a\nb", "words: 2 characters: 2 lines: 1\n"),
-        ("café", "words: 1 characters: 4 lines: 0\n"),
-        ("\n\n", "words: 0 characters: 0 lines: 2\n"),
-        ("", "words: 0 characters: 0 lines: 0\n"),
+        (
+            "hello world\nbye\n",
+            "words: 3 characters: 13 lines: 2 longest_line_words: 2\n",
+        ),
+        ("a\nb", "words: 2 characters: 2 lines: 1 longest_line_words: 1\n"),
+        ("café", "words: 1 characters: 4 lines: 0 longest_line_words: 1\n"),
+        ("\n\n", "words: 0 characters: 0 lines: 2 longest_line_words: 0\n"),
+        ("", "words: 0 characters: 0 lines: 0 longest_line_words: 0\n"),
     ],
 )
 def test_success_output_matches_spec0003_examples(
@@ -88,7 +106,10 @@ def test_crlf_bytes_count_as_one_line(
     path.write_bytes(b"a\r\n")
 
     assert main([str(path)]) == 0
-    assert capsys.readouterr().out == "words: 1 characters: 1 lines: 1\n"
+    assert (
+        capsys.readouterr().out
+        == "words: 1 characters: 1 lines: 1 longest_line_words: 1\n"
+    )
 
 
 def test_lone_cr_bytes_count_as_two_lines(
@@ -99,7 +120,10 @@ def test_lone_cr_bytes_count_as_two_lines(
     path.write_bytes(b"a\rb\r")
 
     assert main([str(path)]) == 0
-    assert capsys.readouterr().out == "words: 2 characters: 2 lines: 2\n"
+    assert (
+        capsys.readouterr().out
+        == "words: 2 characters: 2 lines: 2 longest_line_words: 1\n"
+    )
 
 
 def test_unicode_ls_ps_ff_bytes_count_as_three_lines(
@@ -110,7 +134,7 @@ def test_unicode_ls_ps_ff_bytes_count_as_three_lines(
     path.write_bytes("a\u2028b\u2029\x0c".encode())
 
     assert main([str(path)]) == 0
-    assert capsys.readouterr().out.endswith("lines: 3\n")
+    assert capsys.readouterr().out.endswith("lines: 3 longest_line_words: 1\n")
 
 
 def _make_recording_counter(calls: list[str], result: int) -> Any:
@@ -123,26 +147,38 @@ def _make_recording_counter(calls: list[str], result: int) -> Any:
     return _recording_counter
 
 
-def test_counting_is_delegated_to_all_three_counters(
+def test_counting_is_delegated_to_all_four_counters(
     tmp_path: Path, capsys: pytest.CaptureFixture[str], monkeypatch: pytest.MonkeyPatch
 ) -> None:
     word_calls: list[str] = []
     character_calls: list[str] = []
     line_calls: list[str] = []
+    longest_calls: list[str] = []
 
     monkeypatch.setattr(cli, "count_words", _make_recording_counter(word_calls, 7))
     monkeypatch.setattr(
         cli, "count_characters", _make_recording_counter(character_calls, 42)
     )
     monkeypatch.setattr(cli, "count_lines", _make_recording_counter(line_calls, 5))
+    monkeypatch.setattr(
+        cli, "longest_line_words", _make_recording_counter(longest_calls, 4)
+    )
     path = tmp_path / "notes.txt"
     path.write_text("x", encoding="utf-8")
 
     assert main([str(path)]) == 0
 
-    assert (word_calls, character_calls, line_calls) == (["x"], ["x"], ["x"])
-    assert word_calls[0] is character_calls[0] is line_calls[0]
-    assert capsys.readouterr().out == "words: 7 characters: 42 lines: 5\n"
+    assert (word_calls, character_calls, line_calls, longest_calls) == (
+        ["x"],
+        ["x"],
+        ["x"],
+        ["x"],
+    )
+    assert word_calls[0] is character_calls[0] is line_calls[0] is longest_calls[0]
+    assert (
+        capsys.readouterr().out
+        == "words: 7 characters: 42 lines: 5 longest_line_words: 4\n"
+    )
 
 
 def test_file_is_read_and_decoded_only_once(
