@@ -40,21 +40,18 @@
     "f1f2b85425ea4c6484c6a94101156baa-document-longest-line-field",
     "f1f2b85425ea4c6484c6a94101156baa-longest-line-module-v2",
     "f1f2b85425ea4c6484c6a94101156baa-longest-line-arch-guardrail-v2",
-    "f1f2b85425ea4c6484c6a94101156baa-four-field-output-and-docs-v2"
+    "f1f2b85425ea4c6484c6a94101156baa-four-field-output-and-docs-v2",
+    "f1f2b85425ea4c6484c6a94101156baa-simplify-readme-synthesis-style"
   ],
   "artifact_paths": {
     "DISCOVER": "docs/discovery/DG-0006.md",
     "DEFINE": "docs/strategy/STRAT-0006.md",
     "SPEC": "docs/specs/SPEC-0006.md"
   },
-  "pending_artifacts": {
-    "PBI_PLANNING": {
-      "simplify-readme-synthesis-style": "docs/pbis/SPEC-0006/PBI-0007.md"
-    }
-  },
+  "pending_artifacts": {},
   "quiz_questions": {},
   "passed_quizzes": {},
-  "rework_notes": "A review comment on pull request #27 by mcrasso-marsie rerouted to PBI_PLANNING. The comment asks to rewrite README.md in the Synthesis writing style. The spec requires README.md to document the four-field line and the examples but sets no wording, so a simpler text still satisfies it. Comment: README.md is ok, but I would prefer to simplify it by using the synthesis suggested writing style.",
+  "rework_notes": null,
   "trunk_merge_pending": false,
   "rebase_pending": false,
   "landing_pending": false,
