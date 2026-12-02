@@ -1,0 +1,1 @@
+{"at": "2026-12-02T18:03:12+00:00", "work_item_id": "f1f2b85425ea4c6484c6a94101156baa-simplify-readme-synthesis-style", "stage": "ASSEMBLE", "pbi_id": "simplify-readme-synthesis-style", "model": "openrouter:anthropic/claude-sonnet-5.5", "requests": 6, "input_tokens": 112034, "output_tokens": 4089, "cache_read_tokens": 87057, "cache_write_tokens": 24963}
