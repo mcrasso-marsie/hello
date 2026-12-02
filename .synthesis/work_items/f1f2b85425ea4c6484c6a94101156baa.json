@@ -47,7 +47,11 @@
     "DEFINE": "docs/strategy/STRAT-0006.md",
     "SPEC": "docs/specs/SPEC-0006.md"
   },
-  "pending_artifacts": {},
+  "pending_artifacts": {
+    "PBI_PLANNING": {
+      "simplify-readme-synthesis-style": "docs/pbis/SPEC-0006/PBI-0007.md"
+    }
+  },
   "quiz_questions": {},
   "passed_quizzes": {},
   "rework_notes": "A review comment on pull request #27 by mcrasso-marsie rerouted to PBI_PLANNING. The comment asks to rewrite README.md in the Synthesis writing style. The spec requires README.md to document the four-field line and the examples but sets no wording, so a simpler text still satisfies it. Comment: README.md is ok, but I would prefer to simplify it by using the synthesis suggested writing style.",
