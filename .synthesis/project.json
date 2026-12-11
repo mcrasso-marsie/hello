@@ -14,5 +14,16 @@
   },
   "provenance": "created",
   "acceptance_skill": "/Users/marco/src/marsie/synthesis/resources/skills/acceptance/SKILL.md",
-  "judge_model": "openrouter:anthropic/claude-opus-5.5"
+  "models": {
+    "LAND": {
+      "model": "openrouter:anthropic/claude-opus-5.5",
+      "effort": "medium",
+      "thinking": false
+    },
+    "COMMENT_JUDGE": {
+      "model": "openrouter:anthropic/claude-opus-5.5",
+      "effort": "medium",
+      "thinking": false
+    }
+  }
 }
